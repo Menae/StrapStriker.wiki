@@ -6,5 +6,5 @@
 
 ## 📌 クイックリンク
 * **Gitリポジトリ:** [https://github.com/Menae/StrapStriker]
-* **企画書/仕様書（最新版）:** [ここにGoogle Drive等のリンク、またはWiki内の仕様詳細リンク]
+* **企画書/仕様書:** [ここにGoogle Drive等のリンク、またはWiki内の仕様詳細リンク]
 * **タスク管理表:** [ここにTrelloやNotion等のリンク]
