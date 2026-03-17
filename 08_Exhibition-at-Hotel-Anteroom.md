@@ -3,5 +3,23 @@
 アンテルーム京都での展示で使用した、ホテル側への操作マニュアル・装飾関連資料をまとめています。
 購入物やに展示状況ついて確認したい場合に参照してください。
 
-| ファイル | 備考 |
+# **実際の展示風景**
+![TenjiFukei](https://github.com/user-attachments/assets/efa0e60d-51df-4696-bcb6-628a78119ca1)　![IMG_2796](https://github.com/user-attachments/assets/9490cc5b-69f4-411e-813b-3912724a3fad)
+
+
+| 備考 | ファイル |
 | :--- | :--- |
+| 実機設計 | 写真撮ったら貼ります |
+| 展示マニュアル | [引継ぎ資料_展示マニュアル.pdf](https://github.com/user-attachments/files/26066579/_.pdf) |
+| 装飾・借用物 | [引継ぎ資料_展示装飾・借用物.pdf](https://github.com/user-attachments/files/26067160/_.pdf) |
+| 展示での注意点 | [引継ぎ資料_展示注意点.pdf](https://github.com/user-attachments/files/26066749/_.pdf) |
+| 車窓撮影交渉 | [引継ぎ資料_鉄道会社メール書き起こし.pdf](https://github.com/user-attachments/files/26066761/_.pdf) |
+| 中吊り広告 aiデータ | 他作品のポスターであるため先生に確認してから |
+
+# **操作説明書**
+<img width="2000" height="1414" alt="操作説明0201" src="https://github.com/user-attachments/assets/b45553b3-c2b8-464f-b896-15159e949325" />
+
+
+
+
+
