@@ -19,8 +19,11 @@
 | 車窓撮影交渉 | [引継ぎ資料_鉄道会社メール書き起こし.pdf](https://github.com/user-attachments/files/26066761/_.pdf) |
 | 中吊り広告 aiデータ | 他作品のポスターであるため先生に確認してから |
 
+---
+
 # **操作説明**
 キャプションボードと合わせて設置していた操作説明です。制作しています。
+
 <img width="500" height="353.5" alt="操作説明0201" src="https://github.com/user-attachments/assets/b45553b3-c2b8-464f-b896-15159e949325" />
 
 
