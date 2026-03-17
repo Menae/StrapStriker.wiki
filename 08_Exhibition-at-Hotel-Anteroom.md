@@ -6,8 +6,8 @@
 ---
 
 # **実際の展示風景**
-<img src="https://github.com/user-attachments/assets/efa0e60d-51df-4696-bcb6-628a78119ca1" width="500">
-<img src="https://github.com/user-attachments/assets/9490cc5b-69f4-411e-813b-3912724a3fad" width="500">
+<img src="https://github.com/user-attachments/assets/efa0e60d-51df-4696-bcb6-628a78119ca1" width="300">
+<img src="https://github.com/user-attachments/assets/9490cc5b-69f4-411e-813b-3912724a3fad" width="300">
 
 
 | 備考 | ファイル |
@@ -21,7 +21,7 @@
 
 # **操作説明**
 キャプションボードと合わせて設置していた操作説明です。制作しています。
-<img width="600" height="424.2" alt="操作説明0201" src="https://github.com/user-attachments/assets/b45553b3-c2b8-464f-b896-15159e949325" />
+<img width="500" height="353.5" alt="操作説明0201" src="https://github.com/user-attachments/assets/b45553b3-c2b8-464f-b896-15159e949325" />
 
 
 
