@@ -4,7 +4,7 @@
 購入物やに展示状況ついて確認したい場合に参照してください。
 
 # **実際の展示風景**
-<img src=![TenjiFukei](https://github.com/user-attachments/assets/efa0e60d-51df-4696-bcb6-628a78119ca1) width="300" height="200">
+<img src="https://github.com/user-attachments/assets/efa0e60d-51df-4696-bcb6-628a78119ca1" width="300">
 ![IMG_2796](https://github.com/user-attachments/assets/9490cc5b-69f4-411e-813b-3912724a3fad)
 
 
