@@ -8,7 +8,7 @@
 ## **実際の展示風景**
 <img src="https://github.com/user-attachments/assets/efa0e60d-51df-4696-bcb6-628a78119ca1" width="300">
 <img src="https://github.com/user-attachments/assets/9490cc5b-69f4-411e-813b-3912724a3fad" width="300">
-
+<br>
 
 | 備考 | ファイル |
 | :--- | :--- |
