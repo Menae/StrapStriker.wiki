@@ -18,7 +18,7 @@
 | 中吊り広告 aiデータ | 他作品のポスターであるため先生に確認してから |
 
 # **操作説明書**
-<img width="500" height="1414" alt="操作説明0201" src="https://github.com/user-attachments/assets/b45553b3-c2b8-464f-b896-15159e949325" />
+<img width="500" height="353.5" alt="操作説明0201" src="https://github.com/user-attachments/assets/b45553b3-c2b8-464f-b896-15159e949325" />
 
 
 
