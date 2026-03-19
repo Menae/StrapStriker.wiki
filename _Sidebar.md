@@ -6,6 +6,5 @@
 * [3. プロジェクト構造・仕様書](03_Technical‐and‐Specs)
 * [4. 素材・中間データ管理と権利](04_Assets‐and‐Licenses)
 * [5. 開発ノウハウと今後の課題](05_Knowhow‐and‐Future‐Work)
-<!-- * [📋 議事録](06_Minutes) -->
-* [6. プレゼン資料 & フィードバック](06_Presentation-materials-&-Feedback)
+* [6. 議事録 & プレゼン資料 & フィードバック](06_Minutes-&-Presentation-materials-&-Feedback)
 * [7. Hotel Anteroom 展示](07_Exhibition-at-Hotel-Anteroom)
