@@ -6,7 +6,7 @@
 
 | 備考 | ファイル |
 | :--- | :--- |
-| 全期間分の議事録まとめ | [引継ぎ資料_議事録.pdf](https://github.com/user-attachments/files/26002864/_.pdf) |
+| 全期間分の議事録まとめ | [📄引継ぎ資料_議事録.pdf](https://github.com/user-attachments/files/26002864/_.pdf) |
 
 > 💡 今後議事録を追加する際は、このページのテーブルに日付・概要とともに追記してください。
 
