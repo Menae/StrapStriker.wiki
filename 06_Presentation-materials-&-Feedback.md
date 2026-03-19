@@ -11,8 +11,11 @@
 | 2025/10/27 | ジャンキャリ（発表後） | [📄 STRAP_ジャンキャリ後プレゼン.pdf](https://github.com/user-attachments/files/26002911/STRAP_.pdf) | 📝[引継ぎ資料_ジャンキャリFB.pdf](https://github.com/user-attachments/files/26106873/_.FB.pdf) |
 | 2025/12/6 | EGG（発表後） | [📄 STRAP_EGG後プレゼン.pdf](https://github.com/user-attachments/files/26002912/STRAP_EGG.pdf) | 📝[引継ぎ資料_EGGプレゼン後FB.pdf](https://github.com/user-attachments/files/26106879/_EGG.FB.pdf) |
 | 2026/1/13 | 鉄道会社メール用企画書 | [📄 鉄道会社メール用企画書.pdf](https://github.com/user-attachments/files/26002913/default.pdf) |   |
+| 2026/2/9 | アンテルーム後 |   | 📝[引継ぎ資料_アンテルーム後FB.pdf](https://github.com/user-attachments/files/26113963/_.FB.pdf) |
+
 
 ---
+
 
 
 ### その他のタイミングでのフィードバック
