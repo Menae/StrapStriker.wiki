@@ -9,7 +9,7 @@
 
 | 備考 | ファイル |
 | :--- | :--- |
-| 実機の吊り方 | [引継ぎ資料_実機の吊り方.pdf](https://github.com/user-attachments/files/26106485/_.pdf) |
+| 実機の吊り方 | [📄引継ぎ資料_実機の吊り方.pdf](https://github.com/user-attachments/files/26106485/_.pdf) |
 | 展示マニュアル | [📄引継ぎ資料_展示マニュアル.pdf](https://github.com/user-attachments/files/26066579/_.pdf) |
 | 装飾・借用物 | [📄引継ぎ資料_展示装飾・借用物.pdf](https://github.com/user-attachments/files/26067160/_.pdf) |
 | 展示での注意点 | [📄[引継ぎ資料_展示注意点.pdf](https://github.com/user-attachments/files/26106474/_.pdf) |
