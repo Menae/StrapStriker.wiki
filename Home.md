@@ -12,7 +12,7 @@
 | :--- | :--- |
 | **Gitリポジトリ** | [https://github.com/Menae/StrapStriker](https://github.com/Menae/StrapStriker) |
 | **企画書 / 仕様書** | [ここにGoogle Drive等のリンクを記載] |
-| **タスク管理** | [ここにTrelloやNotion等のリンクを記載] |
+| **タスク管理** | [引継ぎ資料_タスクシート.pdf](https://github.com/user-attachments/files/26121377/_.pdf) |
 
 ---
 
