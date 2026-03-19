@@ -7,12 +7,13 @@
 
 | 日時 | 発表・イベント名 | プレゼン資料 | フィードバック資料 |
 | :---: | :--- | :---: | :---: |
-| 2025/9/17 | ゼミ合宿 | [📄 STRAPSTRIKER_プレゼン資料01.pdf](https://github.com/user-attachments/files/26002905/STRAPSTRIKER_.01.pdf) | 各回ごとに分けてから貼ります |
-| 2025/10/27 | ジャンキャリ（発表後） | [📄 STRAP_ジャンキャリ後プレゼン.pdf](https://github.com/user-attachments/files/26002911/STRAP_.pdf) |   |
+| 2025/9/17 | ゼミ合宿 | [📄 STRAPSTRIKER_プレゼン資料01.pdf](https://github.com/user-attachments/files/26002905/STRAPSTRIKER_.01.pdf) | 📝[引継ぎ資料_合宿プレゼン後FB.pdf](https://github.com/user-attachments/files/26106860/_.FB.pdf) |
+| 2025/10/27 | ジャンキャリ（発表後） | [📄 STRAP_ジャンキャリ後プレゼン.pdf](https://github.com/user-attachments/files/26002911/STRAP_.pdf) | 📝  |
 | 2025/12/6 | EGG（発表後） | [📄 STRAP_EGG後プレゼン.pdf](https://github.com/user-attachments/files/26002912/STRAP_EGG.pdf) |   |
 | 2026/1/13 | 鉄道会社メール用企画書 | [📄 鉄道会社メール用企画書.pdf](https://github.com/user-attachments/files/26002913/default.pdf) |   |
 
 ---
+
 
 ### その他のタイミングでのフィードバック
 STRAP STRIKERを開発する前段階の物も含みます。作品問わず参考になる点があるため、ぜひ役立ててください。
