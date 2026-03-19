@@ -11,7 +11,6 @@
 | :--- | :--- |
 | **仕様書** | [StrapStriker 仕様書（Notion）](https://aoba3910.notion.site/StrapStriker-255d170c9aca808c8160c9d044d00759) |
 | **素材置き場（Google Drive）** | [Google Drive](https://drive.google.com/drive/folders/1zY-5Q2HGhzc5zi_UKATPeYYMBlR7BJhK) |
-| **議事録** | [📄 引継ぎ資料_議事録.pdf](https://github.com/user-attachments/files/26002864/_.pdf) |
 
 > ⚠️ Git にコミットするのは **Unity にインポート済みの最終データ** のみです。
 > .psd 等の生データは Google Drive で管理してください。リポジトリには含めないこと。
