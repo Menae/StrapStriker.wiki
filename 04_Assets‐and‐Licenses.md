@@ -42,6 +42,7 @@ Git リポジトリには含まれていない、編集可能な生データ（�
 | :--- | :--- | :---: | :---: | :--- |
 | 小キック | 効果音ラボ | 可 | 不可 | https://soundeffect-lab.info/agreement/ |
 | 【効果音】電車の走行音「ガタンゴトン」 | ポケットサウンド | 可 | 不可 | https://pocket-se.info/rules/ |
+| かわいいポップな感じのBGM | uminominato | 不明 | 不明 | https://uminominato.booth.pm/items/6228168 |
 
 ※ プロジェクトから削除済みのアセットはこのリストには記載していません。
 
