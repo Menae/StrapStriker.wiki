@@ -8,3 +8,4 @@
 * [5. 開発ノウハウと今後の課題](05_Knowhow‐and‐Future‐Work)
 * [6. 議事録 & プレゼン資料 & フィードバック](06_Minutes-&-Presentation-materials-&-Feedback)
 * [7. Hotel Anteroom 展示](07_Exhibition-at-Hotel-Anteroom)
+* [8. ハードウェア開発の軌跡](08_Hardware)
